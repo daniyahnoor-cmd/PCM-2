@@ -1,0 +1,131 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "c1",
+        "name": "Karachi \u2194 Hyderabad",
+        "type": "logistics"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.01,
+            24.86
+          ],
+          [
+            68.37,
+            25.39
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "c2",
+        "name": "Hyderabad \u2194 Sukkur",
+        "type": "logistics"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            68.37,
+            25.39
+          ],
+          [
+            68.86,
+            27.71
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "c3",
+        "name": "Lahore \u2194 Faisalabad",
+        "type": "industrial"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.36,
+            31.52
+          ],
+          [
+            73.08,
+            31.45
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "c4",
+        "name": "Faisalabad \u2194 Multan",
+        "type": "agri"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.08,
+            31.45
+          ],
+          [
+            71.52,
+            30.16
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "c5",
+        "name": "Lahore \u2194 Islamabad",
+        "type": "industrial"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            74.36,
+            31.52
+          ],
+          [
+            73.05,
+            33.68
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "c6",
+        "name": "Islamabad \u2194 Peshawar",
+        "type": "resilience"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.05,
+            33.68
+          ],
+          [
+            71.53,
+            34.02
+          ]
+        ]
+      }
+    }
+  ]
+}

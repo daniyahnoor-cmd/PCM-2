@@ -1,0 +1,696 @@
+[
+  {
+    "id": "v01",
+    "name": "E-Ride Karachi",
+    "sector": "EV_MOBILITY",
+    "baseCity": "Karachi",
+    "province": "Sindh",
+    "regionType": "URBAN",
+    "baseCoord": [
+      67.0099,
+      24.8615
+    ],
+    "startYear": 2025,
+    "maxScale": 0.85,
+    "growth": {
+      "k": 0.55,
+      "x0": 2032
+    },
+    "image": "/images/placeholder-city.jpg",
+    "narrative": "Two- and three-wheeler electrification + charging micro-hubs around dense neighborhoods.",
+    "expansions": [
+      {
+        "year": 2030,
+        "city": "Hyderabad",
+        "coord": [
+          68.373,
+          25.396
+        ],
+        "province": "Sindh",
+        "regionType": "INDUSTRIAL_CORRIDOR",
+        "weight": 0.35
+      },
+      {
+        "year": 2035,
+        "city": "Sukkur",
+        "coord": [
+          68.8574,
+          27.7052
+        ],
+        "province": "Sindh",
+        "regionType": "INDUSTRIAL_CORRIDOR",
+        "weight": 0.25
+      }
+    ]
+  },
+  {
+    "id": "v02",
+    "name": "Lahore ChargeGrid",
+    "sector": "EV_MOBILITY",
+    "baseCity": "Lahore",
+    "province": "Punjab",
+    "regionType": "URBAN",
+    "baseCoord": [
+      74.3587,
+      31.5204
+    ],
+    "startYear": 2025,
+    "maxScale": 0.95,
+    "growth": {
+      "k": 0.6,
+      "x0": 2031
+    },
+    "image": "/images/placeholder-city.jpg",
+    "narrative": "Charging corridors + fleet conversion for last-mile logistics.",
+    "expansions": [
+      {
+        "year": 2030,
+        "city": "Faisalabad",
+        "coord": [
+          73.0845,
+          31.4504
+        ],
+        "province": "Punjab",
+        "regionType": "INDUSTRIAL_CORRIDOR",
+        "weight": 0.35
+      },
+      {
+        "year": 2035,
+        "city": "Islamabad",
+        "coord": [
+          73.0479,
+          33.6844
+        ],
+        "province": "ICT",
+        "regionType": "URBAN",
+        "weight": 0.2
+      }
+    ]
+  },
+  {
+    "id": "v03",
+    "name": "Islamabad E-Bus Pilot",
+    "sector": "EV_MOBILITY",
+    "baseCity": "Islamabad",
+    "province": "ICT",
+    "regionType": "URBAN",
+    "baseCoord": [
+      73.0479,
+      33.6844
+    ],
+    "startYear": 2026,
+    "maxScale": 0.7,
+    "growth": {
+      "k": 0.5,
+      "x0": 2033
+    },
+    "image": "/images/placeholder-city.jpg",
+    "narrative": "Electric buses for BRT lines + depot charging optimization.",
+    "expansions": [
+      {
+        "year": 2032,
+        "city": "Peshawar",
+        "coord": [
+          71.5249,
+          34.0151
+        ],
+        "province": "Khyber Pakhtunkhwa",
+        "regionType": "URBAN",
+        "weight": 0.3
+      }
+    ]
+  },
+  {
+    "id": "v04",
+    "name": "ConceptLoop Circular Karachi",
+    "sector": "CIRCULARITY_WASTE",
+    "baseCity": "Karachi",
+    "province": "Sindh",
+    "regionType": "URBAN",
+    "baseCoord": [
+      67.02,
+      24.9
+    ],
+    "startYear": 2025,
+    "maxScale": 0.9,
+    "growth": {
+      "k": 0.62,
+      "x0": 2030
+    },
+    "image": "/images/placeholder-factory.jpg",
+    "narrative": "Industrial waste diversion + reuse marketplace for factories.",
+    "expansions": [
+      {
+        "year": 2030,
+        "city": "Hyderabad",
+        "coord": [
+          68.4,
+          25.38
+        ],
+        "province": "Sindh",
+        "regionType": "INDUSTRIAL_CORRIDOR",
+        "weight": 0.25
+      },
+      {
+        "year": 2034,
+        "city": "Lahore",
+        "coord": [
+          74.33,
+          31.55
+        ],
+        "province": "Punjab",
+        "regionType": "INDUSTRIAL_CORRIDOR",
+        "weight": 0.2
+      }
+    ]
+  },
+  {
+    "id": "v05",
+    "name": "Faisalabad Textile Circularity",
+    "sector": "CIRCULARITY_WASTE",
+    "baseCity": "Faisalabad",
+    "province": "Punjab",
+    "regionType": "INDUSTRIAL_CORRIDOR",
+    "baseCoord": [
+      73.0845,
+      31.4504
+    ],
+    "startYear": 2026,
+    "maxScale": 0.8,
+    "growth": {
+      "k": 0.58,
+      "x0": 2032
+    },
+    "image": "/images/placeholder-factory.jpg",
+    "narrative": "Closed-loop textile processing + water reuse retrofits for mills."
+  },
+  {
+    "id": "v06",
+    "name": "Sialkot Green Leather",
+    "sector": "CIRCULARITY_WASTE",
+    "baseCity": "Sialkot",
+    "province": "Punjab",
+    "regionType": "INDUSTRIAL_CORRIDOR",
+    "baseCoord": [
+      74.5431,
+      32.4945
+    ],
+    "startYear": 2027,
+    "maxScale": 0.72,
+    "growth": {
+      "k": 0.52,
+      "x0": 2034
+    },
+    "image": "/images/placeholder-factory.jpg",
+    "narrative": "Cleaner production + chemical recovery for export supply chains."
+  },
+  {
+    "id": "v07",
+    "name": "Rural Clean Cook Punjab",
+    "sector": "CLEAN_COOKING",
+    "baseCity": "Multan",
+    "province": "Punjab",
+    "regionType": "AGRI_BELT",
+    "baseCoord": [
+      71.5249,
+      30.1575
+    ],
+    "startYear": 2025,
+    "maxScale": 0.92,
+    "growth": {
+      "k": 0.7,
+      "x0": 2029
+    },
+    "image": "/images/placeholder-solar.jpg",
+    "narrative": "Efficient stoves + microfinance bundles for rural households.",
+    "expansions": [
+      {
+        "year": 2030,
+        "city": "Sukkur",
+        "coord": [
+          68.86,
+          27.71
+        ],
+        "province": "Sindh",
+        "regionType": "AGRI_BELT",
+        "weight": 0.3
+      },
+      {
+        "year": 2035,
+        "city": "Quetta",
+        "coord": [
+          66.98,
+          30.18
+        ],
+        "province": "Balochistan",
+        "regionType": "FRONTIER_RESILIENCE",
+        "weight": 0.2
+      }
+    ]
+  },
+  {
+    "id": "v08",
+    "name": "KP Clean Cooking Hubs",
+    "sector": "CLEAN_COOKING",
+    "baseCity": "Peshawar",
+    "province": "Khyber Pakhtunkhwa",
+    "regionType": "URBAN",
+    "baseCoord": [
+      71.55,
+      34.02
+    ],
+    "startYear": 2026,
+    "maxScale": 0.78,
+    "growth": {
+      "k": 0.6,
+      "x0": 2031
+    },
+    "image": "/images/placeholder-solar.jpg",
+    "narrative": "Urban-to-rural distribution hubs for efficient cooking tech."
+  },
+  {
+    "id": "v09",
+    "name": "AgriWater Sensors Punjab",
+    "sector": "AGRI_WATER",
+    "baseCity": "Multan",
+    "province": "Punjab",
+    "regionType": "AGRI_BELT",
+    "baseCoord": [
+      71.52,
+      30.16
+    ],
+    "startYear": 2025,
+    "maxScale": 0.88,
+    "growth": {
+      "k": 0.6,
+      "x0": 2031
+    },
+    "image": "/images/placeholder-city.jpg",
+    "narrative": "Soil moisture + irrigation advisory for water productivity.",
+    "expansions": [
+      {
+        "year": 2030,
+        "city": "Faisalabad",
+        "coord": [
+          73.1,
+          31.44
+        ],
+        "province": "Punjab",
+        "regionType": "AGRI_BELT",
+        "weight": 0.25
+      },
+      {
+        "year": 2036,
+        "city": "Sukkur",
+        "coord": [
+          68.86,
+          27.71
+        ],
+        "province": "Sindh",
+        "regionType": "AGRI_BELT",
+        "weight": 0.22
+      }
+    ]
+  },
+  {
+    "id": "v10",
+    "name": "Sindh Flood-Resilient Farms",
+    "sector": "AGRI_WATER",
+    "baseCity": "Hyderabad",
+    "province": "Sindh",
+    "regionType": "AGRI_BELT",
+    "baseCoord": [
+      68.37,
+      25.39
+    ],
+    "startYear": 2026,
+    "maxScale": 0.76,
+    "growth": {
+      "k": 0.55,
+      "x0": 2033
+    },
+    "image": "/images/placeholder-city.jpg",
+    "narrative": "Resilient cropping packages + drainage mapping for flood-prone areas."
+  },
+  {
+    "id": "v11",
+    "name": "Solar Rooftops Karachi",
+    "sector": "RENEWABLE_ENERGY",
+    "baseCity": "Karachi",
+    "province": "Sindh",
+    "regionType": "URBAN",
+    "baseCoord": [
+      67.04,
+      24.86
+    ],
+    "startYear": 2025,
+    "maxScale": 0.9,
+    "growth": {
+      "k": 0.65,
+      "x0": 2030
+    },
+    "image": "/images/placeholder-solar.jpg",
+    "narrative": "Rooftop solar aggregation + O&M for SMEs.",
+    "expansions": [
+      {
+        "year": 2030,
+        "city": "Lahore",
+        "coord": [
+          74.36,
+          31.52
+        ],
+        "province": "Punjab",
+        "regionType": "URBAN",
+        "weight": 0.25
+      }
+    ]
+  },
+  {
+    "id": "v12",
+    "name": "Punjab Solar Irrigation",
+    "sector": "RENEWABLE_ENERGY",
+    "baseCity": "Faisalabad",
+    "province": "Punjab",
+    "regionType": "AGRI_BELT",
+    "baseCoord": [
+      73.08,
+      31.45
+    ],
+    "startYear": 2026,
+    "maxScale": 0.82,
+    "growth": {
+      "k": 0.58,
+      "x0": 2032
+    },
+    "image": "/images/placeholder-solar.jpg",
+    "narrative": "Solar tube-well conversion + efficient pumping advisory."
+  },
+  {
+    "id": "v13",
+    "name": "Wind Corridor Sindh",
+    "sector": "RENEWABLE_ENERGY",
+    "baseCity": "Hyderabad",
+    "province": "Sindh",
+    "regionType": "INDUSTRIAL_CORRIDOR",
+    "baseCoord": [
+      68.45,
+      25.35
+    ],
+    "startYear": 2027,
+    "maxScale": 0.75,
+    "growth": {
+      "k": 0.52,
+      "x0": 2034
+    },
+    "image": "/images/placeholder-solar.jpg",
+    "narrative": "Community-linked wind projects + grid integration services."
+  },
+  {
+    "id": "v14",
+    "name": "Industrial Retrofit Lahore",
+    "sector": "ENERGY_EFFICIENCY",
+    "baseCity": "Lahore",
+    "province": "Punjab",
+    "regionType": "INDUSTRIAL_CORRIDOR",
+    "baseCoord": [
+      74.32,
+      31.56
+    ],
+    "startYear": 2026,
+    "maxScale": 0.88,
+    "growth": {
+      "k": 0.62,
+      "x0": 2031
+    },
+    "image": "/images/placeholder-factory.jpg",
+    "narrative": "Motor/boiler retrofits + measurement & verification bundles.",
+    "expansions": [
+      {
+        "year": 2031,
+        "city": "Faisalabad",
+        "coord": [
+          73.08,
+          31.45
+        ],
+        "province": "Punjab",
+        "regionType": "INDUSTRIAL_CORRIDOR",
+        "weight": 0.35
+      },
+      {
+        "year": 2036,
+        "city": "Sialkot",
+        "coord": [
+          74.54,
+          32.49
+        ],
+        "province": "Punjab",
+        "regionType": "INDUSTRIAL_CORRIDOR",
+        "weight": 0.2
+      }
+    ]
+  },
+  {
+    "id": "v15",
+    "name": "Green Buildings Islamabad",
+    "sector": "ENERGY_EFFICIENCY",
+    "baseCity": "Islamabad",
+    "province": "ICT",
+    "regionType": "URBAN",
+    "baseCoord": [
+      73.06,
+      33.7
+    ],
+    "startYear": 2025,
+    "maxScale": 0.8,
+    "growth": {
+      "k": 0.6,
+      "x0": 2030
+    },
+    "image": "/images/placeholder-city.jpg",
+    "narrative": "Building energy ratings + retrofit pipeline for offices and campuses."
+  },
+  {
+    "id": "v16",
+    "name": "Low-Carbon Cement North",
+    "sector": "GREEN_CONSTRUCTION",
+    "baseCity": "Islamabad",
+    "province": "ICT",
+    "regionType": "INDUSTRIAL_CORRIDOR",
+    "baseCoord": [
+      72.98,
+      33.64
+    ],
+    "startYear": 2028,
+    "maxScale": 0.68,
+    "growth": {
+      "k": 0.5,
+      "x0": 2036
+    },
+    "image": "/images/placeholder-factory.jpg",
+    "narrative": "Materials innovation + blended cement adoption for construction clusters."
+  },
+  {
+    "id": "v17",
+    "name": "Flood-Resilient Housing Sindh",
+    "sector": "GREEN_CONSTRUCTION",
+    "baseCity": "Sukkur",
+    "province": "Sindh",
+    "regionType": "FRONTIER_RESILIENCE",
+    "baseCoord": [
+      68.86,
+      27.71
+    ],
+    "startYear": 2027,
+    "maxScale": 0.72,
+    "growth": {
+      "k": 0.55,
+      "x0": 2034
+    },
+    "image": "/images/placeholder-city.jpg",
+    "narrative": "Climate-resilient low-cost housing footprints + local materials."
+  },
+  {
+    "id": "v18",
+    "name": "Balochistan Green Bricks",
+    "sector": "GREEN_CONSTRUCTION",
+    "baseCity": "Quetta",
+    "province": "Balochistan",
+    "regionType": "FRONTIER_RESILIENCE",
+    "baseCoord": [
+      66.98,
+      30.18
+    ],
+    "startYear": 2028,
+    "maxScale": 0.6,
+    "growth": {
+      "k": 0.5,
+      "x0": 2037
+    },
+    "image": "/images/placeholder-factory.jpg",
+    "narrative": "Efficient kilns + alternative materials to cut emissions + cost."
+  },
+  {
+    "id": "v19",
+    "name": "IoT Water Governance Punjab",
+    "sector": "CLIMATE_IOT_DATA",
+    "baseCity": "Lahore",
+    "province": "Punjab",
+    "regionType": "URBAN",
+    "baseCoord": [
+      74.38,
+      31.52
+    ],
+    "startYear": 2026,
+    "maxScale": 0.85,
+    "growth": {
+      "k": 0.6,
+      "x0": 2032
+    },
+    "image": "/images/placeholder-city.jpg",
+    "narrative": "District dashboards for water allocation + leakage + compliance."
+  },
+  {
+    "id": "v20",
+    "name": "Indus Basin Data Lab",
+    "sector": "CLIMATE_IOT_DATA",
+    "baseCity": "Islamabad",
+    "province": "ICT",
+    "regionType": "URBAN",
+    "baseCoord": [
+      73.05,
+      33.69
+    ],
+    "startYear": 2025,
+    "maxScale": 0.78,
+    "growth": {
+      "k": 0.58,
+      "x0": 2031
+    },
+    "image": "/images/placeholder-city.jpg",
+    "narrative": "Climate risk analytics + early warning integration for planners.",
+    "expansions": [
+      {
+        "year": 2030,
+        "city": "Gilgit",
+        "coord": [
+          74.31,
+          35.92
+        ],
+        "province": "Gilgit-Baltistan",
+        "regionType": "FRONTIER_RESILIENCE",
+        "weight": 0.25
+      },
+      {
+        "year": 2035,
+        "city": "Gwadar",
+        "coord": [
+          62.33,
+          25.13
+        ],
+        "province": "Balochistan",
+        "regionType": "FRONTIER_RESILIENCE",
+        "weight": 0.2
+      }
+    ]
+  },
+  {
+    "id": "v21",
+    "name": "Gwadar Microgrid & Cold Chain",
+    "sector": "RENEWABLE_ENERGY",
+    "baseCity": "Gwadar",
+    "province": "Balochistan",
+    "regionType": "FRONTIER_RESILIENCE",
+    "baseCoord": [
+      62.33,
+      25.13
+    ],
+    "startYear": 2027,
+    "maxScale": 0.62,
+    "growth": {
+      "k": 0.48,
+      "x0": 2036
+    },
+    "image": "/images/placeholder-solar.jpg",
+    "narrative": "Renewables + cold chain to support coastal livelihoods."
+  },
+  {
+    "id": "v22",
+    "name": "Gilgit Heat-Pump Housing",
+    "sector": "ENERGY_EFFICIENCY",
+    "baseCity": "Gilgit",
+    "province": "Gilgit-Baltistan",
+    "regionType": "FRONTIER_RESILIENCE",
+    "baseCoord": [
+      74.31,
+      35.92
+    ],
+    "startYear": 2028,
+    "maxScale": 0.58,
+    "growth": {
+      "k": 0.45,
+      "x0": 2037
+    },
+    "image": "/images/placeholder-city.jpg",
+    "narrative": "Efficient heating retrofits for cold climate buildings."
+  },
+  {
+    "id": "v23",
+    "name": "Quetta EV Freight Pilot",
+    "sector": "EV_MOBILITY",
+    "baseCity": "Quetta",
+    "province": "Balochistan",
+    "regionType": "FRONTIER_RESILIENCE",
+    "baseCoord": [
+      66.95,
+      30.19
+    ],
+    "startYear": 2029,
+    "maxScale": 0.55,
+    "growth": {
+      "k": 0.42,
+      "x0": 2038
+    },
+    "image": "/images/placeholder-city.jpg",
+    "narrative": "Electric freight pilots connecting frontier nodes to corridors."
+  },
+  {
+    "id": "v24",
+    "name": "Circular Ports Gwadar",
+    "sector": "CIRCULARITY_WASTE",
+    "baseCity": "Gwadar",
+    "province": "Balochistan",
+    "regionType": "FRONTIER_RESILIENCE",
+    "baseCoord": [
+      62.31,
+      25.11
+    ],
+    "startYear": 2029,
+    "maxScale": 0.58,
+    "growth": {
+      "k": 0.45,
+      "x0": 2037
+    },
+    "image": "/images/placeholder-factory.jpg",
+    "narrative": "Port-adjacent recycling + material recovery hubs."
+  },
+  {
+    "id": "v25",
+    "name": "Clean Cooking AJK",
+    "sector": "CLEAN_COOKING",
+    "baseCity": "Muzaffarabad (AJK)",
+    "province": "AJK",
+    "regionType": "FRONTIER_RESILIENCE",
+    "baseCoord": [
+      73.47,
+      34.37
+    ],
+    "startYear": 2028,
+    "maxScale": 0.6,
+    "growth": {
+      "k": 0.48,
+      "x0": 2036
+    },
+    "image": "/images/placeholder-solar.jpg",
+    "narrative": "Clean cooking diffusion into hill communities via local distributors."
+  }
+]

@@ -1,0 +1,185 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "f1",
+        "name": "Lahore Retrofit Cluster",
+        "kind": "industrial_retrofit",
+        "startYear": 2029
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.15,
+              31.4
+            ],
+            [
+              74.55,
+              31.4
+            ],
+            [
+              74.55,
+              31.7
+            ],
+            [
+              74.15,
+              31.7
+            ],
+            [
+              74.15,
+              31.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "f2",
+        "name": "Karachi Green Construction Zone",
+        "kind": "green_buildings",
+        "startYear": 2031
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              66.86,
+              24.75
+            ],
+            [
+              67.25,
+              24.75
+            ],
+            [
+              67.25,
+              25.05
+            ],
+            [
+              66.86,
+              25.05
+            ],
+            [
+              66.86,
+              24.75
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "f3",
+        "name": "Faisalabad Industrial Efficiency Belt",
+        "kind": "efficiency",
+        "startYear": 2032
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.85,
+              31.32
+            ],
+            [
+              73.25,
+              31.32
+            ],
+            [
+              73.25,
+              31.6
+            ],
+            [
+              72.85,
+              31.6
+            ],
+            [
+              72.85,
+              31.32
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "f4",
+        "name": "Sindh Agri-Water Pilot Zone",
+        "kind": "agri_water",
+        "startYear": 2028
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              67.9,
+              25.1
+            ],
+            [
+              68.7,
+              25.1
+            ],
+            [
+              68.7,
+              25.9
+            ],
+            [
+              67.9,
+              25.9
+            ],
+            [
+              67.9,
+              25.1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "f5",
+        "name": "Gwadar Resilience Works",
+        "kind": "resilience",
+        "startYear": 2034
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              62.05,
+              24.95
+            ],
+            [
+              62.55,
+              24.95
+            ],
+            [
+              62.55,
+              25.35
+            ],
+            [
+              62.05,
+              25.35
+            ],
+            [
+              62.05,
+              24.95
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
